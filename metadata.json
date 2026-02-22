@@ -1,0 +1,5 @@
+{
+  "name": "NFC Business Card System",
+  "description": "A complete backend and frontend system for generating and managing NFC business cards with dynamic VCF generation.",
+  "requestFramePermissions": []
+}
